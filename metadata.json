@@ -1,0 +1,6 @@
+{
+  "name": "Inklab Digital Printers",
+  "description": "Inklab Digital Printers — Working production print shop on Kweria Road, Globe View Plaza 1st Floor F3, off Khoja Roundabout Nairobi. In-house digital press, walk-in proofing, and fast turnaround for magazines, flyers, certificates, books, and commercial print.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

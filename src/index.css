@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-magenta: #EC008C;
+    --color-cyan: #00AEEF;
+    --color-yellow: #FFF200;
+    --color-rich-black: #1A1A1A;
+    --color-uncoated: #F7F4EE;
+    --color-steel: #B8B2A7;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F7F4EE;
+    color: #1A1A1A;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.03em;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Accessible focus indicators using CMY accent */
+  *:focus-visible {
+    outline: 2px solid #00AEEF;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 3px rgba(236, 0, 140, 0.3);
+  }
+}
+
+/* Technical Dashboard trim marks and corner brackets */
+.trim-corner {
+  position: relative;
+}
+.trim-corner-tl::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  border-top: 2px solid #00AEEF;
+  border-left: 2px solid #00AEEF;
+  pointer-events: none;
+  z-index: 10;
+}
+.trim-corner-tr::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 14px;
+  height: 14px;
+  border-top: 2px solid #EC008C;
+  border-right: 2px solid #EC008C;
+  pointer-events: none;
+  z-index: 10;
+}
+.trim-corner-br::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 14px;
+  height: 14px;
+  border-bottom: 2px solid #1A1A1A;
+  border-right: 2px solid #1A1A1A;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Proof Sheet & Data Grid Background Pattern */
+.bg-proof-grid {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(184, 178, 167, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 178, 167, 0.25) 1px, transparent 1px);
+}
+
