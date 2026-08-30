@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { MessageCircle, FileText, ArrowRight } from 'lucide-react';
+import { MessageCircle, FileText } from 'lucide-react';
 import { RegistrationMark } from './RegistrationMark';
+import heroPressImg from '../assets/images/hero_digital_press_1788081492156.jpg';
 
 export const Hero: React.FC = () => {
   const shouldReduceMotion = useReducedMotion();
@@ -131,7 +132,7 @@ export const Hero: React.FC = () => {
                   transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
                 >
                   <img
-                    src="/src/assets/images/hero_digital_press_1788081492156.jpg"
+                    src={heroPressImg}
                     alt="Cyan plate separation"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover filter contrast-125 hue-rotate-180"
@@ -146,7 +147,7 @@ export const Hero: React.FC = () => {
                   transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
                 >
                   <img
-                    src="/src/assets/images/hero_digital_press_1788081492156.jpg"
+                    src={heroPressImg}
                     alt="Magenta plate separation"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover filter contrast-125 hue-rotate-90"
@@ -155,7 +156,7 @@ export const Hero: React.FC = () => {
 
                 {/* Full Color Image */}
                 <img
-                  src="/src/assets/images/hero_digital_press_1788081492156.jpg"
+                  src={heroPressImg}
                   alt="Production digital printing press at Inklab Digital Printers Globe View Plaza Nairobi"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"

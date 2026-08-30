@@ -1,4 +1,8 @@
 import { PrintProduct, ReviewItem, GallerySample } from '../types';
+import heroPressImg from '../assets/images/hero_digital_press_1788081492156.jpg';
+import printSampleFanImg from '../assets/images/print_sample_fan_1788081510982.jpg';
+import proofingStationImg from '../assets/images/proofing_station_1788081527301.jpg';
+import bookStacksImg from '../assets/images/book_stacks_print_1788082915787.jpg';
 
 export const PRINT_PRODUCTS: PrintProduct[] = [
   {
@@ -188,7 +192,7 @@ export const GALLERY_SAMPLES: GallerySample[] = [
     category: 'Publishing',
     specs: 'A4, 150gsm Silk Interior, 300gsm Gloss Laminated Cover, Saddle-Stitch',
     rotation: -2.5,
-    imageUrl: '/src/assets/images/print_sample_fan_1788081510982.jpg',
+    imageUrl: printSampleFanImg,
     caption: 'Clean page imposition, sharp photo saturation, zero bleed offset.'
   },
   {
@@ -197,7 +201,7 @@ export const GALLERY_SAMPLES: GallerySample[] = [
     category: 'Shop Floor',
     specs: 'Heavy paper feed trays, inline booklet finisher, CMYK toner calibration',
     rotation: 1.5,
-    imageUrl: '/src/assets/images/hero_digital_press_1788081492156.jpg',
+    imageUrl: heroPressImg,
     caption: 'Our in-house production press at Globe View Plaza Room F3.'
   },
   {
@@ -206,7 +210,7 @@ export const GALLERY_SAMPLES: GallerySample[] = [
     category: 'Quality Control',
     specs: '100% manual sheet inspection under balanced 5000K illumination',
     rotation: -1,
-    imageUrl: '/src/assets/images/proofing_station_1788081527301.jpg',
+    imageUrl: proofingStationImg,
     caption: 'Every job is proofed before volume press run to verify registration and trim.'
   },
   {
@@ -215,7 +219,7 @@ export const GALLERY_SAMPLES: GallerySample[] = [
     category: 'Educational',
     specs: '300gsm C1S Art Card Cover, Gloss Laminate, Perfect Bound Spines',
     rotation: 2,
-    imageUrl: '/src/assets/images/print_sample_fan_1788081510982.jpg',
+    imageUrl: bookStacksImg,
     caption: 'Palletized book orders packaged for distribution across Kenya.'
   }
 ];
